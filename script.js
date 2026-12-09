@@ -4,7 +4,7 @@ menuButton?.addEventListener("click", () => nav.classList.toggle("open"));
 nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => nav.classList.remove("open")));
 
 // Paste the deployed Google Apps Script Web App URL here to enable live survey collection.
-const CRAZY_SURVEY_ENDPOINT = "PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const CRAZY_SURVEY_ENDPOINT = "https://script.google.com/macros/s/AKfycbwuD0dCsvUeYXipI2EDCTAZffG46TN2gFh652SxqbzihVjMA6wjj3vEatuNEVcBi9Rp/exec";
 
 const priceSurvey = document.getElementById("priceSurvey");
 const surveyStatus = document.getElementById("surveyStatus");
