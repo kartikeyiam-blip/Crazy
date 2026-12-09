@@ -2,3 +2,32 @@
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}@keyframes bubble{0%{background-position:0 100%,0 100%}100%{background-position:0 0,0 0}}
 @media(max-width:800px){.wrap{width:min(100% - 36px,600px)}.announcement-right{display:none}.nav{height:68px}.nav nav,.nav-cta{display:none}.menu-toggle{display:block}.nav nav.open{display:flex;position:absolute;z-index:20;top:98px;left:0;right:0;background:var(--paper);padding:22px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}.hero{grid-template-columns:1fr;padding-top:38px;gap:20px}.hero h1{font-size:clamp(64px,16vw,100px)}.eyebrow{font-size:8px;gap:12px}.hero-art{height:480px}.hero-pack{right:17%;top:75px;transform:rotate(8deg) scale(.88);transform-origin:top right}.can-glass{left:14%;transform:rotate(-12deg) scale(.88);transform-origin:bottom left}.hero-foot{margin-top:48px;font-size:8px}.section{padding-top:78px;padding-bottom:78px}.manifesto-grid{grid-template-columns:1fr;gap:25px}.manifesto h2,.section-heading h2,.mix-inner h2{font-size:clamp(62px,15vw,90px)}.section-heading{display:block;margin:30px 0 35px}.section-heading>p{margin-top:20px}.format-grid{grid-template-columns:1fr}.format-card{min-height:500px}.sachet-stage,.tub-stage{height:345px}.flavour-grid{grid-template-columns:1fr}.flavour{height:340px}.fruit,.cola-orb{width:165px;height:165px;top:75px}.mix-visuals{grid-template-columns:1fr;gap:35px}.mix-inner h2{font-size:clamp(58px,14vw,85px)}.launch-stamp{width:70px;height:70px;font-size:9px;right:0;top:75px}.launch h2{font-size:clamp(58px,14vw,100px)}.launch-bottom{margin-top:70px;gap:15px;flex-direction:column}.footer-inner{justify-content:space-between}.footer-inner>span{display:none}}
 @media(max-width:420px){.hero-art{height:410px}.hero-pack{right:10%;transform:rotate(8deg) scale(.75)}.can-glass{left:10%;bottom:42px;transform:rotate(-12deg) scale(.75)}.art-sticker{top:145px}.burst-two{bottom:35px}.hero-actions{gap:14px}.button{padding:15px 12px;gap:10px;font-size:9px}.text-link{font-size:8px}.format-card{padding:16px}.signup{flex-direction:column;border:0;gap:10px}.signup input{border-bottom:2px solid var(--ink)}.signup button{padding:16px}}
+
+
+/* Customer price research */
+.price-research{background:#eaff00;color:#11120e}
+.price-research-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:8%;margin-top:42px;align-items:start}
+.research-tag{font:10px "DM Mono",monospace;letter-spacing:.1em}
+.price-intro h2{font-size:clamp(62px,8vw,105px);line-height:.83;letter-spacing:-.09em;margin:25px 0}
+.price-intro h2 span{color:#6d7600}
+.price-intro>p:not(.research-tag){font-size:15px;line-height:1.7;max-width:410px}
+.price-intro .research-small{font:9px "DM Mono",monospace;color:#555b00;margin-top:28px}
+.price-survey{background:#f5f4ed;padding:30px}
+.price-survey fieldset{border:0;border-bottom:1px solid #1113;padding:0 0 24px;margin:0 0 24px;min-width:0}
+.price-survey legend{font-size:17px;font-weight:700;line-height:1.35;margin-bottom:15px;padding:0;width:100%}
+.price-survey legend span{font:10px "DM Mono";color:#879500;margin-right:10px}
+.survey-options{display:flex;flex-wrap:wrap;gap:8px}
+.survey-options label{cursor:pointer}
+.survey-options input{position:absolute;opacity:0;pointer-events:none}
+.survey-options label span{display:block;border:1px solid #1115;padding:11px 13px;font:11px "DM Mono";transition:background .18s,color .18s,border-color .18s}
+.survey-options input:checked+span{background:#11120e;color:#eaff00;border-color:#11120e}
+.survey-options input:focus-visible+span{outline:2px solid #879500;outline-offset:3px}
+.survey-options-two label span{min-width:130px;text-align:center}
+.survey-email{display:block;font:10px "DM Mono";letter-spacing:.06em}
+.survey-email input{display:block;width:100%;margin-top:9px;border:1px solid #1115;background:transparent;padding:14px;font:12px "Space Grotesk";outline-offset:3px}
+.survey-submit{width:100%;margin-top:20px;border:0;background:#eaff00;color:#11120e;padding:17px;text-align:left;font:11px "DM Mono";letter-spacing:.08em;cursor:pointer;display:flex;justify-content:space-between}
+.survey-submit span{font-size:18px}
+.survey-submit:disabled{opacity:.55;cursor:wait}
+.survey-status{font:10px "DM Mono";line-height:1.6;color:#555;margin:14px 0 0}
+.survey-privacy{font:9px "DM Mono";color:#888;margin:8px 0 0}
+@media(max-width:800px){.price-research-grid{grid-template-columns:1fr;gap:30px}.price-intro h2{font-size:clamp(62px,15vw,90px)}.price-survey{padding:22px 17px}}
