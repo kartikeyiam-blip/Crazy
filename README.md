@@ -20,3 +20,21 @@ Open `index.html` in a browser. No build step or dependencies are required.
 - No ingredients, nutrition facts, prices, health claims, certifications or launch dates are asserted.
 - The email form is demo-only and does not collect or store email addresses. Connect a form or mailing-list service before using it to collect leads.
 - Google Fonts are loaded from Google Fonts; the site still works with fallback fonts if unavailable.
+
+
+## Customer price research survey
+
+The site includes a "YOU SET THE PRICE" survey. It is market research only; CRAZY is not currently for sale and no final price is set.
+
+### Connect survey responses to Google Sheets (free)
+
+1. Sign in to Google and open https://script.google.com/.
+2. Create a **New project**.
+3. Copy the contents of `google-apps-script/Code.gs` from this repository into the Apps Script editor, replacing the starter code.
+4. Click **Deploy → New deployment**. Select **Web app**.
+5. Set **Execute as** to **Me** and **Who has access** to **Anyone**, then deploy and complete Google's authorization prompts.
+6. Copy the Web app URL (it ends in `/exec`).
+7. In this repository, open `script.js` and replace `PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE` with the URL. Commit the change to the deployment branch or main after review.
+8. Deploy the updated site on Vercel. Submit a test response; the Apps Script creates a Google Sheet named **CRAZY — Customer Price Research** in the Google account that owns the script.
+
+The sheet records the submission time, price preferences, packaging preference, and optional email. The survey is not a purchase form. Keep the Apps Script URL private to your website configuration where practical; anyone who obtains the deployed URL may submit responses. Review submissions for spam before using them for pricing decisions.
