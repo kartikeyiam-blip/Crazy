@@ -31,3 +31,12 @@
 .survey-status{font:10px "DM Mono";line-height:1.6;color:#555;margin:14px 0 0}
 .survey-privacy{font:9px "DM Mono";color:#888;margin:8px 0 0}
 @media(max-width:800px){.price-research-grid{grid-template-columns:1fr;gap:30px}.price-intro h2{font-size:clamp(62px,15vw,90px)}.price-survey{padding:22px 17px}}
+
+/* Founder story */
+.founder-story{padding-top:95px;padding-bottom:95px}
+.founder-story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;margin-top:38px;align-items:start}
+.founder-story-grid h2{font-size:clamp(62px,8vw,105px);line-height:.83;letter-spacing:-.09em;margin:0}
+.founder-story-grid h2 span{color:#b3c800}
+.founder-story-copy{max-width:570px}
+.founder-story-copy p{font-size:17px;line-height:1.7;color:#555;margin:0 0 14px}
+@media(max-width:800px){.founder-story-grid{grid-template-columns:1fr;gap:24px}.founder-story-grid h2{font-size:clamp(62px,15vw,90px)}}
