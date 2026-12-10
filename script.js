@@ -39,7 +39,7 @@ const signup = document.getElementById("signup");
 const message = document.getElementById("formMessage");
 signup?.addEventListener("submit", (event) => {
   event.preventDefault();
-  message.textContent = "Thanks for the interest! This is a demo — connect a mailing-list service to collect signups.";
+  message.textContent = "Email signups are not connected yet, so your email has not been saved. Please use the customer research survey above.";
   signup.reset();
 });
 
